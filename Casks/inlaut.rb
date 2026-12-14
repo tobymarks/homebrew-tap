@@ -1,12 +1,12 @@
 cask "inlaut" do
-  version "0.7.0"
+  version "0.7.1"
 
   language "de" do
-    sha256 "c6ce3fffd8206125a863ab24b5724519ea9b7478ef58e316d083b4fef59b1cf6"
+    sha256 "9598fe3395568eb1d831ca4c812e71e5986c2f51051a3c2ce9924dba4451132e"
     ""
   end
   language "en", default: true do
-    sha256 "dd588810a4d7e6e201983e32f09af619041037283d219ce2d8706ea5ff756da8"
+    sha256 "b4f012f44db98524fa4235cfd73198eb3089195033b5432f87ef94d225535702"
     "-en"
   end
 
